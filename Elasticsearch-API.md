@@ -1,6 +1,3 @@
-ELASTIC SEARCH API
-==================
-
 ## "Endpoints"
 
 Existen templates para facilitar las consultas a elasticsearch, sin embargo, el filtrado de los objetos respuesta debe hacerse como un parametro en la url.
