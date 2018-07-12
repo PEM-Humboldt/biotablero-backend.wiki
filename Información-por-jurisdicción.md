@@ -1,4 +1,4 @@
-En los siguientes puntos se describe como hacer uso de cada template.
+En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida para consultar los datos de la gráfica de áreas por jurisdicción.
 
 El Endpoint para hacer uso de todos los templates listados en esta página es: `/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
 
@@ -78,6 +78,47 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
             "doc_count": 17,
             "area": {
               "value": 6615.07643670634
+            }
+          },
+          ...
+        ]
+      }
+    }
+  }
+  ```
+* Área por distrito:
+
+  Body request:
+  ```json
+  {
+    "id": "carByDistritoArea",
+    "params": {
+      "id_car": "<id_car>"
+    }
+  }
+  ```
+
+  Example response:
+  ```json
+  {
+    "aggregations": {
+      "total_area": {
+        "value": 1611034.09333048
+      },
+      "areas": {
+        "buckets": [
+          {
+            "key": "Altoandino cordillera oriental",
+            "doc_count": 1,
+            "area": {
+              "value": 472295.798552602
+            }
+          },
+          {
+            "key": "Altoandino influencia llanera",
+            "doc_count": 1,
+            "area": {
+              "value": 97838.9009363924
             }
           },
           ...
