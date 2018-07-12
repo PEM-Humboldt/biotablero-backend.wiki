@@ -1,6 +1,4 @@
-## "Endpoints"
-
-Existen templates para facilitar las consultas a elasticsearch, sin embargo, el filtrado de los objetos respuesta debe hacerse como un parametro en la url.
+Llamaremos "endoints" a los templates para facilitar las consultas en elasticsearch, sin embargo, el filtrado de los objetos respuesta debe hacerse como un parametro en la url.
 
 * ### Datos para gráficas de barra dentro de una jurisdicción:
   
