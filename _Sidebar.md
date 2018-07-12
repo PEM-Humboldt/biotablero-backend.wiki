@@ -1,2 +1,3 @@
 **[Home](https://github.com/PEM-Humboldt/biotablero-backend/wiki)**
-* **[Endpoints](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Elasticsearch-API)**
+* **[Elasticsearch API](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Elasticsearch-API)**
+  * [Endpoints](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Elasticsearch-API)
