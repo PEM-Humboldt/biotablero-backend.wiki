@@ -1,11 +1,11 @@
-En los siguientes puntos se describe como hacer uso de cada template, tener en cuenta que hay nombres que cambian dentro del parametro "filter_path" en la url.
+En los siguientes puntos se describe como hacer uso de cada template.
+
+El Endpoint para hacer uso de todos los templates listados en esta página es: `/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
 
 Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
 
-* Área por bioma: `/_search/template?filter_path=aggregations.by_bioma.buckets,aggregations.total_area`
+* Área por bioma:
 
-  Tener en cuenta que la información de cada bioma está dentro del objecto "by_bioma" (dentro de "buckets").
-  
   Body request:
   ```json
   {
@@ -20,7 +20,7 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
   ```json
   {
     "aggregations": {
-      "by_bioma": {
+      "areas": {
         "buckets": [
           {
             "key": "Orobioma Andino Altoandino cordillera oriental",
@@ -45,9 +45,7 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
     }
   }
   ```
-* Área por factor de compensación: `/_search/template?filter_path=aggregations.by_fc.buckets,aggregations.total_area`
-
-  Tener en cuenta que la información de cada factor de compensación está dentro del objecto "by_fc" (dentro de "buckets").
+* Área por factor de compensación:
 
   Body request:
   ```json
@@ -66,7 +64,7 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
       "total_area": {
         "value": 1611034.0934433707
       },
-      "by_fc": {
+      "areas": {
         "buckets": [
           {
             "key": 4.25,
