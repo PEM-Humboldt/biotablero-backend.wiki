@@ -6,5 +6,8 @@
 
 ## Endpoints:
   Llamaremos "endpoints" a los templates para facilitar las consultas en elasticsearch, sin embargo, el filtrado de los objetos respuesta debe hacerse como un parametro en la url.
- * [Información de área por bioma, distrito y factor de compensación dentro de una jurisdicción](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-por-jurisdicci%C3%B3n)
-  * [Información de área por subzonas hidrográficas dentro de un bioma](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-por-bioma)
+  * Consultas:
+    * [Información de área por bioma, distrito y factor de compensación dentro de una jurisdicción](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-por-jurisdicci%C3%B3n)
+    * [Información de área por subzonas hidrográficas dentro de un bioma](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-por-bioma)
+  * Compensaciones:
+    * [Información de qué y cuánto compensar](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-de-qu%C3%A9-y-cu%C3%A1nto-compensar)
