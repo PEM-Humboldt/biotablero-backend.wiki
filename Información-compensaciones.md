@@ -1,8 +1,8 @@
 En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida para consultar los datos de la gráfica de qué y cuánto compensar.
 
-El Endpoint para hacer uso de todos los templates listados en esta página es: `/_search/template?filter_path=hits.hits.fields`
-
 * Qué y cuánto compensar:
+
+  Endpoint: `/biomas_compensaciones/_search/template?filter_path=hits.hits.fields`
 
   Body request:
   ```json
@@ -82,6 +82,42 @@ El Endpoint para hacer uso de todos los templates listados en esta página es: `
             "TRANSFORMADA_AFECTADA": [
               26.2201254904
             ]
+          }
+        },
+        ...
+      ]
+    }
+  }
+  ```
+
+* Dónde compensar:
+
+  Endpoint: `/biomas_compensaciones/_search/template?filter_path=hits.hits._source`
+
+  Body request:
+  ```json
+  {
+    "id": "dondeCompensar"
+  }
+  ```
+
+  Example Response:
+  ```json
+  {
+    "hits": {
+      "hits": [
+        {
+          "_source": {
+            "PORCENT_AFECTACION": "0.0009308789",
+            "FACT_COMP": "5.25",
+            "BIOMA_IAVH": "Hidrobioma Altoandino cordillera oriental"
+          }
+        },
+        {
+          "_source": {
+            "PORCENT_AFECTACION": "0.0502126523",
+            "FACT_COMP": "8.0",
+            "BIOMA_IAVH": "Orobioma Andino Cordillera oriental Magdalena medio"
           }
         },
         ...
