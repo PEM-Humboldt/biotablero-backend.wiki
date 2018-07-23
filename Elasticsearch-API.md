@@ -10,4 +10,4 @@
     * [Información de área por bioma, distrito y factor de compensación dentro de una jurisdicción](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-por-jurisdicci%C3%B3n)
     * [Información de área por subzonas hidrográficas dentro de un bioma](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-por-bioma)
   * Compensaciones:
-    * [Información de qué y cuánto compensar](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-de-qu%C3%A9-y-cu%C3%A1nto-compensar)
+    * [Información de qué, cuánto, cómo y dónde compensar](https://github.com/PEM-Humboldt/biotablero-backend/wiki/Informaci%C3%B3n-compensaciones)
