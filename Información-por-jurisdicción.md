@@ -1,10 +1,10 @@
 En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida para consultar los datos de la gráfica de áreas por jurisdicción.
 
-El Endpoint para hacer uso de todos los templates listados en esta página es: `/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
-
 Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
 
 * Área por bioma:
+
+  Endpoint: `/corporacion_biomas/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
 
   Body request:
   ```json
@@ -47,6 +47,8 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
   ```
 * Área por factor de compensación:
 
+  Endpoint: `/corporacion_biomas/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
+
   Body request:
   ```json
   {
@@ -87,6 +89,8 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
   }
   ```
 * Área por distrito:
+
+  Endpoint: `/corporacion_distritos/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
 
   Body request:
   ```json

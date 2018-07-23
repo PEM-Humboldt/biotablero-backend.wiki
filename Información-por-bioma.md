@@ -1,6 +1,6 @@
 En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida para consultar los datos de la gráfica de áreas por subzona hidrgráfica para un bioma dado.
 
-El Endpoint para hacer uso de todos los templates listados en esta página es: `/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
+El Endpoint para hacer uso de todos los templates listados en esta página es: `/corporacion_biomas/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
 
 * Área por bioma:
 
