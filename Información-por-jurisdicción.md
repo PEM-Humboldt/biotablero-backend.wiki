@@ -69,17 +69,17 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
       "areas": {
         "buckets": [
           {
-            "key": 4.25,
-            "doc_count": 47,
+            "key": "4.5",
+            "doc_count": 64,
             "area": {
-              "value": 3002.4418652250397
+              "value": 9617.518301931379
             }
           },
           {
-            "key": 4.5,
-            "doc_count": 17,
+            "key": "5.0",
+            "doc_count": 29,
             "area": {
-              "value": 6615.07643670634
+              "value": 2017.64192395079
             }
           },
           ...
