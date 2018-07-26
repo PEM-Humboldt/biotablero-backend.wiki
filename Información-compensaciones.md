@@ -92,36 +92,96 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
 
 * Dónde compensar:
 
-  Endpoint: `/biomas_compensaciones/_search/template?filter_path=hits.hits._source`
+  * Información de agrupación
 
-  Body request:
-  ```json
-  {
-    "id": "dondeCompensar"
-  }
-  ```
+    Endpoint: `/biomas_compensaciones/_search/template?filter_path=hits.hits._source`
 
-  Example Response:
-  ```json
-  {
-    "hits": {
-      "hits": [
-        {
-          "_source": {
-            "PORCENT_AFECTACION": "0.0009308789",
-            "FACT_COMP": "5.25",
-            "BIOMA_IAVH": "Hidrobioma Altoandino cordillera oriental"
-          }
-        },
-        {
-          "_source": {
-            "PORCENT_AFECTACION": "0.0502126523",
-            "FACT_COMP": "8.0",
-            "BIOMA_IAVH": "Orobioma Andino Cordillera oriental Magdalena medio"
-          }
-        },
-        ...
-      ]
+    Body request:
+    ```json
+    {
+      "id": "dondeCompensar"
     }
-  }
-  ```
+    ```
+
+    Example Response:
+    ```json
+    {
+      "hits": {
+        "hits": [
+          {
+            "_source": {
+              "PORCENT_AFECTACION": "0.0009308789",
+              "FACT_COMP": "5.25",
+              "BIOMA_IAVH": "Hidrobioma Altoandino cordillera oriental"
+            }
+          },
+          {
+            "_source": {
+              "PORCENT_AFECTACION": "0.0502126523",
+              "FACT_COMP": "8.0",
+              "BIOMA_IAVH": "Orobioma Andino Cordillera oriental Magdalena medio"
+            }
+          },
+          ...
+        ]
+      }
+    }
+    ```
+
+  * Información para el árbol de decisión del cómo
+
+    Vale la pena aclarar que este endpoint no está en la capcidad de responder a volumenes de datos (resultados) muy altos, cuando eso pase es necesario implentar otra estrategia
+
+    Endpoint: `/proyecto_sogamoso/_search/template?filter_path=aggregations.car.buckets.key,aggregations.car.buckets.szh.buckets.key,aggregations.car.buckets.szh.buckets.results.hits.hits._source`
+
+    Body request:
+    ```json
+    {
+      "id": "donde_compensar_sogamoso"
+    }
+    ```
+
+    Example Response:
+    ```json
+    {
+      "aggregations": {
+        "car": {
+          "buckets": [
+            {
+              "key": "Corporacion Autonoma Regional de Santander",
+              "szh": {
+                "buckets": [
+                  {
+                    "key": "Río Opón",
+                    "results": {
+                      "hits": {
+                        "hits": [
+                          {
+                            "_source": {
+                              "SZH": 2314,
+                              "ESTRATEGIA": "Rehabilitación fuera de áreas SINAP",
+                              "NOMSZH": "Río Opón",
+                              "GROUPS": "2327.00000",
+                              "HA_ES_EJ": "752.21020",
+                              "PDD_SUM": 232,
+                              "BIOMA_IAvH": "Zonobioma Humedo Tropical Magdalena medio y depresión momposina",
+                              "ID_ESTRA": 7,
+                              "IDCAR": "CAS",
+                              "NOMCAR": "Corporacion Autonoma Regional de Santander"
+                            }
+                          },
+                          ...
+                        ]
+                      }
+                    }
+                  },
+                  ...
+                ]
+              }
+            },
+            ...
+          ]
+        }
+      }
+    }
+    ```
