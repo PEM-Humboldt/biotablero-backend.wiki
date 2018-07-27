@@ -2,7 +2,7 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
 
 * Qué y cuánto compensar:
 
-  Endpoint: `/biomas_compensaciones/_search?filter_path=hits.hits.fields,aggregations`
+  Endpoint: `/biomas_compensaciones/_search/template?filter_path=hits.hits.fields,aggregations`
 
   Body request:
   ```json
