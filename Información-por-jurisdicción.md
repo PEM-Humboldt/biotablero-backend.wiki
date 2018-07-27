@@ -4,7 +4,7 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
 
 * Área por bioma:
 
-  Endpoint: `/corporacion_biomas/_search/template?filter_path=aggregations.areas.buckets,aggregations.total_area`
+  Endpoint: `/corporacion_biomas/_search/template?filter_path=aggregations.areas.buckets.key,aggregations.areas.buckets.area,aggregations.areas.buckets.fc.hits.hits._source,aggregations.total_area`
 
   Body request:
   ```json
@@ -23,17 +23,37 @@ Temporalmente el valor del parametro *id_car* siempre es "CORPOBOYACA"
       "areas": {
         "buckets": [
           {
-            "key": "Orobioma Andino Altoandino cordillera oriental",
-            "doc_count": 164,
+            "key": "Helobioma Altoandino cordillera oriental",
             "area": {
-              "value": 106118.02820101002
+              "value": 5077.0524842717
+            },
+            "fc": {
+              "hits": {
+                "hits": [
+                  {
+                    "_source": {
+                      "FC_Valor": "7.00000000000"
+                    }
+                  }
+                ]
+              }
             }
           },
           {
-            "key": "Orobioma de Paramo Altoandino cordillera oriental",
-            "doc_count": 129,
+            "key": "Helobioma Altoandino influencia llanera",
             "area": {
-              "value": 107184.93601248572
+              "value": 356.18133363
+            },
+            "fc": {
+              "hits": {
+                "hits": [
+                  {
+                    "_source": {
+                      "FC_Valor": "7.50000000000"
+                    }
+                  }
+                ]
+              }
             }
           },
           ...
