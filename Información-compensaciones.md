@@ -2,7 +2,7 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
 
 * Qué y cuánto compensar:
 
-  Endpoint: `/biomas_compensaciones/_search/template?filter_path=hits.hits.fields`
+  Endpoint: `/biomas_compensaciones/_search?filter_path=hits.hits.fields,aggregations`
 
   Body request:
   ```json
@@ -30,6 +30,9 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
             "NATURAL_AFECTADA": [
               0.5802344862
             ],
+            "PORCENT_AFECTACION": [
+              9.308789E-4
+            ],
             "FACT_COMP": [
               5.25
             ],
@@ -50,42 +53,13 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
             ]
           }
         },
-        {
-          "fields": {
-            "SECUNDARIA_COMPENSAR": [
-              0.0
-            ],
-            "TOTAL_AFECTADA": [
-              32.6230842879
-            ],
-            "SECUNDARIA_AFECTADA": [
-              0.0
-            ],
-            "NATURAL_AFECTADA": [
-              6.4029587975
-            ],
-            "FACT_COMP": [
-              8.0
-            ],
-            "NATURAL_COMPENSAR": [
-              51.22367038
-            ],
-            "TOTAL_COMPENSAR": [
-              77.4437958704
-            ],
-            "BIOMA_IAVH": [
-              "Orobioma Andino Cordillera oriental Magdalena medio"
-            ],
-            "TRANSFORMADA_COMPENSAR": [
-              26.2201254904
-            ],
-            "TRANSFORMADA_AFECTADA": [
-              26.2201254904
-            ]
-          }
-        },
         ...
       ]
+    },
+    "aggregations": {
+      "total_area": {
+        "value": 649.6984882328001
+      }
     }
   }
   ```
