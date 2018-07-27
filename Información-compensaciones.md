@@ -86,26 +86,26 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
         "car": {
           "buckets": [
             {
-              "key": "Corporacion Autonoma Regional de Santander",
+              "key": "Río Suárez",
               "szh": {
                 "buckets": [
                   {
-                    "key": "Río Opón",
+                    "key": "Corporacion Autonoma Regional de Cundinamarca",
                     "results": {
                       "hits": {
                         "hits": [
                           {
                             "_source": {
-                              "SZH": 2314,
-                              "ESTRATEGIA": "Rehabilitación fuera de áreas SINAP",
-                              "NOMSZH": "Río Opón",
-                              "GROUPS": "2327.00000",
-                              "HA_ES_EJ": "752.21020",
-                              "PDD_SUM": 232,
-                              "BIOMA_IAvH": "Zonobioma Humedo Tropical Magdalena medio y depresión momposina",
-                              "ID_ESTRA": 7,
-                              "IDCAR": "CAS",
-                              "NOMCAR": "Corporacion Autonoma Regional de Santander"
+                              "SZH": 2401,
+                              "ESTRATEGIA": "Recuperación fuera de áreas SINAP",
+                              "NOMSZH": "Río Suárez",
+                              "GROUPS": "1215.00000",
+                              "HA_ES_EJ": "200.55520",
+                              "PDD_SUM": 121,
+                              "BIOMA_IAvH": "Orobioma Andino Altoandino cordillera oriental",
+                              "ID_ESTRA": 5,
+                              "IDCAR": "CAR",
+                              "NOMCAR": "Corporacion Autonoma Regional de Cundinamarca"
                             }
                           },
                           ...
