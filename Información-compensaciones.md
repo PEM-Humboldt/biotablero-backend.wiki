@@ -74,7 +74,7 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
 
     Vale la pena aclarar que este endpoint no está en la capcidad de responder a volumenes de datos (resultados) muy altos, cuando eso pase es necesario implentar otra estrategia
 
-    Endpoint: `/proyecto_sogamoso/_search/template?filter_path=aggregations.szh.buckets.key,aggregations.car.buckets.szh.buckets.key,aggregations.szh.buckets.car.buckets.results.hits.hits._source`
+    Endpoint: `/proyecto_sogamoso/_search/template?filter_path=aggregations.szh.buckets.key,aggregations.szh.buckets.car.buckets.key,aggregations.szh.buckets.car.buckets.results.hits.hits._source`
 
     Body request:
     ```json
