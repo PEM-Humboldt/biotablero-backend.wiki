@@ -7,7 +7,11 @@ En los siguientes puntos se describe, por medio de ejemplos, la entrada y salida
   Body request:
   ```json
   {
-    "id": "queYCuantoCompensar"
+    "id": "queYCuantoCompensar",
+    "params": {
+      "field": "BIOMA_IAVH",
+      "order": "asc"
+    }
   }
   ```
 
